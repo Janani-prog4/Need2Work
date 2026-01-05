@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "880839813425",
+    "project_id": "grama-sevai-app",
+    "storage_bucket": "grama-sevai-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:880839813425:android:8b805cc4d518571642e810",
+        "android_client_info": {
+          "package_name": "com.example.grama_sevai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBxr9pQV_kmk6YKCruIq_la_7JE4_x6w0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
